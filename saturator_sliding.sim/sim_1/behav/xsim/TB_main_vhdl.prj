@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../saturator_sliding.srcs/sources_1/new/main.vhd" \
+"../../../../saturator_sliding.srcs/sources_1/new/saturator.vhd" \
+"../../../../saturator_sliding.srcs/sources_1/new/sliding_window.vhd" \
+"../../../../saturator_sliding.srcs/sources_1/new/TB_main.vhd" \
+
+# Do not sort compile order
+nosort
